@@ -52,5 +52,5 @@ Multiple ML model comparison
 Model persistence using joblib
 Cloud-ready ML pipeline
 
-👤 Author: Atul Vishwakarma
+👤 Author: Thrinesh
 📌 Aspiring AI / Machine Learning Engineer
